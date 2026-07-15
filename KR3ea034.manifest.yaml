@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ea034/v1
 canonical_location: https://kanripo.org/bkk/KR3ea034/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 內經辨言
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ea034_000.yaml, hash: 'sha256:1680daed4b84d9c1a5209ed9068efcc704042400db40c75d655d9781a36cd5e4'}
+  - {seq: 0, filename: KR3ea034_000.yaml, hash: 'sha256:2bd30cc7ff79030868fdf33c5c660d345feb7f189550e367a02460b33f7af59a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ea034_000.markers.yaml, hash: 'sha256:9c3e7981f197287f02aeff77f1c431919471a5d13d14a3563c89d5a83998d307'}
+  - {seq: 0, role: markers, filename: assets/KR3ea034_000.markers.yaml, hash: 'sha256:1251f3ad2910848606f4d8f1f448476455d8b888ff8419c21cb27e1682ce73b2'}
 table_of_contents:
 - ref:
     seq: 0
@@ -41,4 +41,7 @@ table_of_contents:
   label: 內經辯言
   type: section
   level: 1
-hash: sha256:d51d917640fe6ac11f364d8652cdd968d6ca235040b7bbc0d9f0573771886c33
+hash: sha256:8bfe5d1a5b59378a07114b82779c2142f33449accd260f8b7a81812c6121b47a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
